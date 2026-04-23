@@ -1,0 +1,9 @@
+<h1>Home</h1>
+
+<p>
+  <%= link_to "Sign up", sign_up_path %> |
+  <%= link_to "Sign in with password", sign_in_path %> |
+  <button onclick="signInWithPasskey('<%= form_authenticity_token %>')">
+    Sign in with passkey
+  </button>
+</p>

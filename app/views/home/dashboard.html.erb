@@ -1,0 +1,6 @@
+<h1>Dashboard</h1>
+<p>Signed in as <%= current_user.email %></p>
+
+<button onclick="registerPasskey('<%= form_authenticity_token %>')">
+  Register a passkey
+</button>

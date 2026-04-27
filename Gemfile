@@ -17,7 +17,7 @@ gem "stimulus-rails"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
 
-gem "clearance", path: "/Users/valeria/Documents/internal_projects/clearance"
+gem "clearance", github: "thoughtbot/clearance", branch: "vg_add_passkey"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"

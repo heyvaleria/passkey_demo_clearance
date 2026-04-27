@@ -1,5 +1,7 @@
-PATH
-  remote: /Users/valeria/Documents/internal_projects/clearance
+GIT
+  remote: https://github.com/thoughtbot/clearance.git
+  revision: e77489d07dc595cc483a0d14828fbddb817ba795
+  branch: vg_add_passkey
   specs:
     clearance (2.12.0)
       actionmailer (>= 5.0)
